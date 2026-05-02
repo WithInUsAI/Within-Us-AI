@@ -1,7 +1,3 @@
-Here’s a clean, unified GitHub Organization README for WithInUsAI, designed to match your Hugging Face ecosystem and position your GitHub as the execution + engineering layer of your full AI research stack.
-
-⸻
-
 🧠 WithInUsAI
 
 Frontier AI Systems for Recursive, Agentic & Self-Evolving Intelligence
